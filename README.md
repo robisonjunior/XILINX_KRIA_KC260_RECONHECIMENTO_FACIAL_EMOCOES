@@ -2,6 +2,13 @@
 
 Documentação de implantação em produção para um classificador de emoções **MobileNetV2** treinado sob medida (**v5**), executando na DPU da **AMD Xilinx Kria KV260** em conjunto com o detector facial **DenseBox** dentro do ambiente Docker `xilinx/smartcam:2022.1`.
 
+## Imagem Completa do SD Card (Backup / Reprodução)
+
+* **Download direto (ZIP):** [kria_kv260_v5_20261230.img.zip](https://junior-eletronica.s3.us-east-1.amazonaws.com/kria_kv260_v5_20261230/kria_kv260_v5_20261230.img.zip)
+* **Checksum (SHA-256):** [kria_kv260_v5_20261230.img.zip.sha256](https://junior-eletronica.s3.us-east-1.amazonaws.com/kria_kv260_v5_20261230/kria_kv260_v5_20261230.img.zip.sha256)
+* **URI S3:** `s3://junior-eletronica/kria_kv260_v5_20261230/kria_kv260_v5_20261230.img.zip`
+* **Gravação no microSD:** extrair o `.img` e gravar com **balenaEtcher** ou **Win32 Disk Imager** (`Write`).
+
 ## 1. Visão Geral do Sistema e Principais Recursos
 
 * **Hardware Alvo:** AMD Xilinx Kria KV260 Vision AI Starter Kit (`kv260-smartcam` carregado no **slot 0**, `XRT_FLAT`).
